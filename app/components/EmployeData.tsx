@@ -1,6 +1,5 @@
  
 import { useEffect, useState } from "react";
-
 interface Employee {
     id: number;
     firstName: string;
@@ -15,7 +14,7 @@ interface Employee {
 
 function EmployeData() {
     const [employees, setEmployees] = useState<Employee[]>([]);
-    const [allEmployees, setAllEmployees] = useState([]);
+    const [allEmployees, setAllEmployees] = useState<Employee[]>([]);
 
     useEffect(() => {
         const fetchEmployees = async () => {
@@ -88,8 +87,10 @@ function EmployeData() {
                             ))}
                         </tbody>
                     </table>
+
                 </div>
-            </div>   </>
+            </div>
+        </>
     )
 }
 
