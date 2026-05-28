@@ -30,7 +30,7 @@ function EmployeData() {
     return (
         <>    
            
-            <div className="px-10 bg-gray-100">
+            <div className="px-10 bg-gray-100 container mx-auto">
                 <div className="flex justify-end mb-4">
                     <form className="mt-4 max-w-xs" role="search" onSubmit={(e) => e.preventDefault()}>
                         <div className="flex items-center gap-2.5 px-3 py-2.5 rounded-md bg-white dark:bg-neutral-800 outline-1 -outline-offset-1 outline-slate-300 dark:outline-neutral-700 focus-within:outline-2 focus-within:-outline-offset-2 focus-within:outline-blue-600">
@@ -58,7 +58,7 @@ function EmployeData() {
                             className="text-sm text-slate-900 dark:text-slate-50 w-full outline-none" 
                         />
                         </div>   </form>
-                </div>   <div className="relative overflow-x-auto bg-neutral-primary-soft shadow-xs rounded-base border border-default w-full mb-10">
+                </div>   <div className="relative overflow-x-auto shadow-xs rounded-base border border-default w-full mb-10">
                     <table className="w-full text-sm text-left rtl:text-right text-body">
                         <thead className="text-sm text-body bg-neutral-secondary-medium border-b border-default-medium bg-sky-600 text-white">
                             <tr>
@@ -73,8 +73,8 @@ function EmployeData() {
                             </tr>
                         </thead>
                         <tbody>
-                            {employees.map((employee: any) => (
-                                <tr key={employee.id} className="bg-neutral-primary-soft border-b border-default hover:bg-neutral-secondary-medium">
+                            {employees.map((employee: any, index: number) => (
+                                <tr key={employee.id} className={`border-b border-default hover:bg-neutral-secondary-medium ${index % 2 === 0 ? 'bg-gray-100' : 'bg-gray-200'}`}>
                                     <th scope="row" className="px-6 py-4 font-medium text-heading whitespace-nowrap">{employee.id}</th>
                                     <td className="px-6 py-4">{employee.firstName}</td>
                                     <td className="px-6 py-4">{employee.lastName}</td>

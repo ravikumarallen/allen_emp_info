@@ -46,8 +46,8 @@ export default function DashboardPage() {
   return (
     <>
       <Navbar />
-
-      <div className="p-10 bg-gray-100">
+      <div className= "  bg-gray-100">
+      <div className="container p-10 bg-gray-100 w-full mx-auto">
         <h1 className="text-4xl font-bold mb-8">
           Welcome, {user.name}
         </h1>
@@ -96,7 +96,8 @@ export default function DashboardPage() {
         </div>
         
       </div>
-       <EmployeData />
+        <EmployeData />
+      </div>
      
     </>
   );
